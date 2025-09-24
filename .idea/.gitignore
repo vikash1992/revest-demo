@@ -1,3 +1,58 @@
-# Default ignored files
-/shelf/
-/workspace.xml
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# ART/Dalvik VM files
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+captures/
+
+# Gradle files
+.gradle/
+build/
+!gradle-wrapper.jar
+.gradle/
+local.properties
+
+# Android Studio/IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Keystore files (if present, DO NOT share real keystores)
+*.jks
+*.keystore
+*.pem
+
+# NDK
+obj/
+
+# Google Services (keep the template, ignore real configs)
+google-services.json
+google-services.plist
+
+# Log files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java specific
+*.ktlint*
